@@ -57,6 +57,8 @@ Add the following line to run every night:
 > [!TIP]
 > Certbot is smart: by running every day, it won't make any requests to the Let's Encrypt API if the certificate has more than 30 days of validity left. It only renews when necessary.
 
-# Author
+## 📄 License
 
-[alexolinux](https://github.com/alexolinux)
+Copyright (c) 2026 Alex Mendes
+
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
